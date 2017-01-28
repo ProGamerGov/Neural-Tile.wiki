@@ -1,5 +1,27 @@
 ---
 
+#Examples:
+
+---
+
+![](https://i.imgur.com/mLbVVNo.jpg)
+
+Direct link: https://i.imgur.com/mLbVVNo.jpg
+
+* The 2x2 variation of the script was used.
+
+* 7 multires steps were used for each tile.
+
+* An -original_colors value of 0 was used.
+
+* Multires steps: 640, 768, 1024, 1152, 1536, 1664, 1920
+Corresponding Style Scale values: 2, 2, 2, 2, 1.5, 1.2, 1
+
+(3743x3743)
+
+
+---
+
 ![](https://i.imgur.com/YgcXMOs.jpg)
 
 Direct link: https://i.imgur.com/YgcXMOs.jpg
