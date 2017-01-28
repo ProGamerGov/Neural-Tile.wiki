@@ -16,7 +16,7 @@ Direct link: https://i.imgur.com/mLbVVNo.jpg
 
 * Multires steps: 640, 768, 1024, 1152, 1536, 1664, 1920, and the corresponding Style Scale values: 2, 2, 2, 2, 1.5, 1.2, 1
 
-* Original size: 1920x1920
+* [Original size: 1920x1920](https://i.imgur.com/3hGXhgp.jpg)
 
 * Tiled output size: 3743x3743
 
@@ -36,7 +36,7 @@ Direct link: https://i.imgur.com/YgcXMOs.jpg
 
 * An -original_colors value of 0 was used.
 
-* Original size: 1920x1920
+* [Original size: 1920x1920](https://i.imgur.com/3hGXhgp.jpg)
 
 * Tiled output size: 5476x5476
 
