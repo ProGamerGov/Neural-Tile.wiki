@@ -14,8 +14,7 @@ Direct link: https://i.imgur.com/mLbVVNo.jpg
 
 * An -original_colors value of 0 was used.
 
-* Multires steps: 640, 768, 1024, 1152, 1536, 1664, 1920
-Corresponding Style Scale values: 2, 2, 2, 2, 1.5, 1.2, 1
+* Multires steps: 640, 768, 1024, 1152, 1536, 1664, 1920, the corresponding Style Scale values: 2, 2, 2, 2, 1.5, 1.2, 1
 
 * Original size: 1920x1920
 
