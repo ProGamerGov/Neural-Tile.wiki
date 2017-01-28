@@ -20,6 +20,7 @@ Direct link: https://i.imgur.com/mLbVVNo.jpg
 
 * Tiled output size: 3743x3743
 
+* More [examples can be found here](https://imgur.com/a/uARrA).
 
 ---
 
@@ -39,5 +40,7 @@ Direct link: https://i.imgur.com/YgcXMOs.jpg
 * [Original size: 1920x1920](https://i.imgur.com/3hGXhgp.jpg)
 
 * Tiled output size: 5476x5476
+
+* More [examples can be found here](https://imgur.com/a/uARrA).
 
 ---
