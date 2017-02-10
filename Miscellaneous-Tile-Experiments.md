@@ -35,5 +35,9 @@ Blended output: https://i.imgur.com/xe2olam.png
 
 Visible tiles on output: https://i.imgur.com/lpx2JdM.png
 
+* A style_scale value of 5 was used. 
+
+* 400 iterations were used to when processing the tiles.
+
 
 ---
