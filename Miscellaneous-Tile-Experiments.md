@@ -21,4 +21,19 @@ https://gfycat.com/MetallicObeseHarborporpoise
 
 ---
 
+**Style Scale 5 test:**
+
+* **Original:** 
+
+Original styled image: https://i.imgur.com/WqwS9Tq.jpg
+
+Visible tiles on original: https://i.imgur.com/k9ciBrc.png
+
+* **Output:**
+
+Blended output: https://i.imgur.com/xe2olam.png
+
+Visible tiles on output: https://i.imgur.com/lpx2JdM.png
+
+
 ---
